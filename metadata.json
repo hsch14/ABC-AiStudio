@@ -1,0 +1,6 @@
+{
+  "name": "도서 종합 대시보드 & AI 추천 챗봇",
+  "description": "1000여 권의 최신 도서 데이터를 분석하는 종합 대시보드와, 사용자 맞춤형 도서를 추천하는 RAG 기반 인공지능 챗봇입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
